@@ -1,0 +1,38 @@
+/* Список статей на главной странице */
+.post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-list li + li {
+  margin-top: 0.5rem;
+}
+
+/* Навигация по страницам статей */
+.pagination-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pagination-list .active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* Сообщение об ошибке загрузки данных */
+.error {
+  color: #b02a37;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
